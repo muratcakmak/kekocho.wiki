@@ -22,12 +22,13 @@
 + `PATCH /api/questions/:id` - edit a question
 + `DELETE /api/questions/:id` - remove a question
 
-### `answers`
+<!-- I am not sure this part -->
+<!-- ### `answers`
 + `GET /api/answers` - returns relevant answers
 + `GET /api/answers/:id` - returns answers
 + `POST /api/answers` - creates a answer
 + `PATCH /api/answers/:id` - edit a answer
-+ `DELETE /api/answers/:id` - remove a answer
++ `DELETE /api/answers/:id` - remove a answer -->
 
 <!-- This is a bonus feature -->
 <!-- ### `upvotes`
