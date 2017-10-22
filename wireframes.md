@@ -1,7 +1,16 @@
 # Wireframes
 
 ## Session Form
-![session-form](https://raw.githubusercontent.com/appacademy/bluebird/master/wiki/bluebird_session_page.png)
+[[/images/01-SignUp-Login-Page.png|session-form]]
+
+---
+
+
+---
+
+
+---
+
 
 ---
 
