@@ -26,7 +26,6 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title               | string    | not null                       |
 | `body`               | string    | not null                       |
 | `answer_author_id`   | integer   | not null, indexed, foreign key |
 | `question_id`        | integer   | not null, indexed, foreign key |
@@ -41,13 +40,13 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `body`               | string    | not null                       |
-| `parent_comment_id`  | integer   | not null, indexed, foreign key |
-| `question_id`        | integer   | not null, indexed, foreign key |
+| `comment_author_id`  | integer   | not null, indexed, foreign key |
+| `answer_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `parent_comment_id` references `comments`  
-+ `question_id` references `questions`  
++ `comment_author_id` references `users`  
++ `answer_id` references `answers`  
 
 <!-- This part is commented out since it is a bonus requirement -->
 <!--
