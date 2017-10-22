@@ -9,41 +9,35 @@
   + `NavBar`
     + Components:
       + `LinksContainer`
-      + State: `session`
       + `SearchBarContainer`
-      + State: `session`
       + `QuestionModalContainer`
-      + State: `session`
 
 **Note:** All other components are rendered inside of `MainPage`
 
 ## Feed
 + `QuestionIndexContainer` + `QuestionIndex`
-  + Route: `/#/dashboard`
-  + State: `questions`, `users`
-  + Components:
-      + `QuestionIndexItem`
-        + State: `questions[:id]`, `users[:id]`, `ui`
-
-+ `ProfileIndexContainer` + `QuestionIndex`
-  + Route: `/#/users/:userId`
-  + State: `questions`, `users`
-  + Components:
-    + `QuestionIndexItem`
-      + State: `questions[:id]`, `users[:id]`, `ui`
+  + Route: `/#/questions`
+    + State: `questions`, `answers`, `comments` `users`
+      + Components:
+          + `QuestionIndexItem`
+            + State: `questions[:id]`, `answers[:id]`, `users[:id]`, `comments[:id]` `ui`
 
 + `QuestionShowContainer` + `QuestionShow`
   + Route: `/#/questions/:questionId`
-  + State: `questions[:id]`, `users[:id]`, `ui`
+    + State: `questions[:id]`, `users[:id]`, `ui`
 
 + `QuestionFormContainer` + `QuestionForm`
   + Route: `/#/questions/new`
-  + State:`errors.questionForm`
+    + State:`errors.questionForm`
 
 ## SideBar
 + `SideBarContainer`
-
+  + Route: `/#/questions`
+    + State: `questions`, `answers`, `comments` `users`
+      + Components:
+          + `QuestionIndexItem`
+            + State: `questions[:id]`, `answers[:id]`, `users[:id]`, `comments[:id]` `ui`
 ## Session
 + `SessionFormContainer` + `SessionForm`
   + Route: `/#/login` and `/#/signup`
-  + State: `errors.login`
+    + State: `errors.login`
