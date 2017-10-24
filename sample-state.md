@@ -24,12 +24,14 @@ entities: {
     1: {
       id: 1,
       body: "Why do we breathe?",
-      question_author_id: 11
+      question_author_id: 11,
+      answer_ids: [26]
     },
     2: {
       id: 2,
       body: "Where does the sun rise?",
       question_author_id: 69
+      answer_ids: [13]
     }
   },
   answer: {
