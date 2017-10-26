@@ -1,6 +1,6 @@
 # Sample State
 
-```js 
+```js
 entities: {
   users: {
     11: {
@@ -36,12 +36,14 @@ entities: {
   },
   answer: {
     26: {
+      id: 26,
       body: "Because, we have to",
       author_id: 168,
       question_id: 1,
       comments: [1,2]
     },
     13: {
+      id: 13,
       body: "East",
       answer_author_id: 72,
       question_id: 2,
@@ -50,19 +52,36 @@ entities: {
   },
   comments: {
     1 :{
+      id: 1,
       body: "Ohh man!"
       comment_author_id: 168,
       answer_id:1
     },
     2 :{
+      id: 2,
       body: "Noo man!"
       comment_author_id: 69,
       answer_id:1
     },
     5 :{
+      id: 5,
       body: "Noo man!"
       comment_author_id: 11,
       answer_id:2
+    }
+  },
+  topics: {
+    1 :{
+      id: 1
+      body: "Literature"
+    },
+    2 :{
+      id: 2
+      body: "TV Series"
+    },
+    3 :{
+      id: 3
+      body: "Fitness"
     }
   }
 },
@@ -77,6 +96,7 @@ session: {
   currentUser: {
     id: 57,
     username: "omc",
+    topic_ids: [1, 2, 3]
   }
 }
 ```
